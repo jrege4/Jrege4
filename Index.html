@@ -1,85 +1,61 @@
-< Movie Ratings Website by Jaden >
+<!-- Movie Reviews Project by [Your Name] -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Movie Review Website</title>
+  <title>My Movie Reviews</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header>
-    <h1>🎬 Movie Review Website</h1>
-    <p>A project where users can share opinions, ratings, and discover new films.</p>
+    <h1>🎥 My Movie Review Site</h1>
+    <p class="intro">
+      Welcome! This is my website where users can post reviews and ratings for movies they’ve watched.
+    </p>
   </header>
 
-  <section id="overview">
-    <h2>💡 Project Overview</h2>
-    <p>
-      This website allows users to browse a list of movies and submit their own
-      reviews and ratings.
-    </p>
-  </section>
+  <main>
+    <section class="movie" data-movie="Inception">
+      <h2>Weapons</h2> (2025)</h2>
+      <p><strong>Genre:</strong>Horror/Thriller</p>
+      <p>Average Rating: <span class="avg">0</span> ⭐</p>
 
-  <section id="layout">
-    <h2>🧱 Website Layout (Sketch)</h2>
-    <pre>
-    ┌──────────────────────────────┐
-    │         Movie List           │
-    │ ┌────────┐ ┌────────┐ ┌────┐│
-    │ │Poster  │ │Poster  │ │... ││
-    │ └────────┘ └────────┘ └────┘│
-    │  Click → Details Page        │
-    └──────────────────────────────┘
+      <form class="reviewForm">
+        <label>Rate (1-5):</label>
+        <input type="number" min="1" max="5" required class="ratingBox">
+        <br>
+        <label>Comment:</label><br>
+        <textarea class="commentBox" required></textarea><br>
+        <button type="submit">Post Review</button>
+      </form>
 
-    Movie Details Page:
-    ┌──────────────────────────────┐
-    │ Poster | Title | Genre       │
-    │ Description + Avg Rating ★★★★☆│
-    │ Reviews Section               │
-    │ [Add your review + stars ⭐⭐⭐⭐]│
-    └──────────────────────────────┘
-    </pre>
-  </section>
+      <ul class="reviews"></ul>
+    </section>
 
-  <section id="features">
-    <h2>⚙️ Planned Features</h2>
+    <section class="movie" data-movie="Spider-Man: Across the Spider-Verse">
+      <h2>Spider-Man: Across the Spider-Verse (2023)</h2>
+      <p><strong>Genre:</strong> Animation / Action</p>
+      <p>Average Rating: <span class="avg">0</span> ⭐</p>
 
-    <h3>Basic Features</h3>
-    <ul>
-      <li>Display a movie list with titles, posters, and genres</li>
-      <li>Each movie has its own details page</li>
-      <li>Users can add reviews and comments</li>
-      <li>Show an average star rating for each movie</li>
-    </ul>
+      <form class="reviewForm">
+        <label>Rate (1-5):</label>
+        <input type="number" min="1" max="5" required class="ratingBox">
+        <br>
+        <label>Comment:</label><br>
+        <textarea class="commentBox" required></textarea><br>
+        <button type="submit">Post Review</button>
+      </form>
 
-    <h3>Enhanced Features</h3>
-    <ul>
-      <li>User authentication (login/signup)</li>
-      <li>Sort and filter movies by rating or genre</li>
-      <li>Like or upvote other users’ reviews</li>
-    </ul>
-
-    <h3>Advanced Features</h3>
-    <ul>
-      <li>Personalized recommendation engine</li>
-      <li>Integration with external movie APIs (OMDb or TMDb)</li>
-      <li>Dynamic data updates for trending films</li>
-    </ul>
-  </section>
-
-  <section id="tech">
-    <h2>🧰 Planned Tech Stack</h2>
-    <ul>
-      <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
-      <li><strong>Backend:</strong> Node.js + Express (later phase)</li>
-      <li><strong>Database:</strong> MongoDB or Firebase</li>
-      <li><strong>APIs:</strong> The Movie Database (TMDb), OMDb</li>
-    </ul>
-  </section>
+      <ul class="reviews"></ul>
+    </section>
+  </main>
 
   <footer>
-    <p>© 2025 Movie Review Project | Created by Jaden Rege</p>
+    <p>Made by Jaden Rege for my web project</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
