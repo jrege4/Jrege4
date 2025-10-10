@@ -1,4 +1,4 @@
-## Hi there 👋
+## This website has my movie rating and reviews. It also also users to leave their own rating and reviews!
 
 <!--
 **jrege4/Jrege4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
